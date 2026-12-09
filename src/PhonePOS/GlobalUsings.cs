@@ -1,0 +1,15 @@
+global using System;
+global using System.Collections.Generic;
+global using System.Data;
+global using System.Drawing;
+global using System.Globalization;
+global using System.IO;
+global using System.Linq;
+global using System.Text;
+global using System.Windows.Forms;
+global using PhonePOS.Core;
+global using PhonePOS.Data;
+global using PhonePOS.UI;
+global using PhonePOS.Forms;
+global using PhonePOS.Reports;
+global using PhonePOS.Printing;
